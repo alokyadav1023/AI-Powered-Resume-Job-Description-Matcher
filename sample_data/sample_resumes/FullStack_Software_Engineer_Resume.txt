@@ -1,0 +1,32 @@
+﻿PRIYA SHARMA
+Austin, TX | (555) 789-2341 | priya.sharma.dev@email.com
+LinkedIn: linkedin.com/in/priyasharma-dev | GitHub: github.com/priyasharma-dev
+
+PROFESSIONAL SUMMARY
+Results-driven Full Stack Software Engineer with 5+ years of experience building high-availability web applications, distributed backend services, and interactive frontends. Specialized in React, TypeScript, Node.js, Python, and PostgreSQL. Demonstrated expertise in cutting page load times by 50% and scaling APIs to 10M+ requests per day.
+
+TECHNICAL SKILLS
+• Frontend: React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Redux
+• Backend & APIs: Node.js, Express, Python, Django, FastAPI, REST API, GraphQL, Microservices
+• Databases & Cloud: PostgreSQL, MySQL, Redis, MongoDB, AWS (EC2, S3, RDS), Docker
+• Engineering Practices: CI/CD, Git, GitHub, Jest, PyTest, Agile, Scrum, System Design
+
+WORK EXPERIENCE
+Senior Full Stack Engineer | CloudWave Technologies | 2021 - Present
+• Engineered responsive web applications with React, Next.js, and TypeScript, serving over 1.5M monthly active users with 99.95% uptime.
+• Architected resilient backend REST and GraphQL microservices using Node.js, Express, and PostgreSQL with Redis caching.
+• Led database migration from monolithic MySQL to partitioned PostgreSQL, decreasing complex query latency by 42%.
+• Integrated CI/CD pipelines via GitHub Actions and Docker containerization, reducing release deployment cycle time from 2 hours to 8 minutes.
+
+Full Stack Developer | NexaDigital Labs | 2019 - 2021
+• Built dynamic dashboard UIs and analytics reporting tools using React and Chart.js.
+• Developed REST APIs with Python/Django and PostgreSQL, implementing JWT authentication and rate limiting.
+• Collaborated with UX designers and product managers in 2-week Agile sprints to deliver 15+ major client features on schedule.
+
+EDUCATION
+Bachelor of Science in Information Technology
+University of Texas at Austin | 2015 - 2019
+
+CERTIFICATIONS & PROJECTS
+• AWS Certified Solutions Architect – Associate
+• Real-Time Collaborative Workspace: Built full-stack web app with React, Node.js, and WebSockets.

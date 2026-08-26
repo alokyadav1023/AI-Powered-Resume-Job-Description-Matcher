@@ -1,0 +1,21 @@
+﻿JOB TITLE: Senior Full Stack Engineer (React & Python)
+COMPANY: CloudScale Tech
+LOCATION: Austin, TX (Hybrid)
+EXPERIENCE REQUIRED: 4+ Years
+
+ABOUT THE ROLE:
+CloudScale Tech is looking for a talented Senior Full Stack Software Engineer to build robust, modern cloud applications. You will work across the entire stack—from creating intuitive React interfaces to architecting high-performance Python microservices.
+
+KEY RESPONSIBILITIES:
+• Develop responsive, performant web applications using React, TypeScript, Next.js, and modern CSS.
+• Architect scalable backend REST and GraphQL APIs using Python (FastAPI/Django) or Node.js.
+• Design, optimize, and maintain relational databases (PostgreSQL/MySQL) and caching layers (Redis).
+• Establish CI/CD pipelines with GitHub Actions and containerize applications with Docker.
+• Participate in architectural design reviews, code reviews, and mentor junior engineers.
+
+REQUIRED SKILLS:
+• Strong proficiency in React, TypeScript, and JavaScript.
+• Hands-on backend experience with Python (FastAPI/Django) or Node.js.
+• Deep understanding of PostgreSQL, SQL optimization, and database schema design.
+• Familiarity with Docker, CI/CD, and AWS cloud infrastructure.
+• Experience with automated testing frameworks (PyTest, Jest).

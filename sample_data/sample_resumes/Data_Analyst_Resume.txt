@@ -1,0 +1,27 @@
+﻿MARCUS CHEN
+Chicago, IL | (555) 432-8765 | marcus.chen.data@email.com
+LinkedIn: linkedin.com/in/marcuschen-analytics
+
+PROFESSIONAL SUMMARY
+Analytical and detail-oriented Senior Data Analyst with 4+ years of experience translating massive multi-source datasets into actionable business insights. Highly skilled in advanced SQL queries, Python data analysis (Pandas, NumPy), Tableau dashboard creation, and statistical predictive modeling.
+
+TECHNICAL SKILLS
+• Data Analytics & Tools: SQL, Python, Pandas, NumPy, Scipy, Excel, Tableau, PowerBI, Google Data Studio
+• Databases & Big Data: PostgreSQL, MySQL, Snowflake, BigQuery, ETL Pipelines
+• Statistics & Modeling: Regression Analysis, A/B Testing, Hypothesis Testing, Scikit-Learn
+• Soft Skills: Stakeholder Management, Data Storytelling, Cross-Functional Collaboration, Problem Solving
+
+WORK EXPERIENCE
+Senior Data Analyst | Horizon Financial Group | 2022 - Present
+• Designed and automated executive KPI dashboards in Tableau and PowerBI, reducing weekly reporting preparation time by 15 hours.
+• Wrote optimized SQL queries across Snowflake and BigQuery data warehouses containing 50M+ transactional records.
+• Formulated A/B testing frameworks that guided digital product checkout optimizations, lifting conversion rate by 18.5%.
+• Partnered with C-suite executives and product managers to define growth metrics and deliver predictive churn models in Python.
+
+Data Analyst | Metro Retail Analytics | 2020 - 2022
+• Performed exploratory data analysis on customer transaction datasets using Python (Pandas, Matplotlib) and SQL.
+• Built automated ETL pipelines to clean and transform daily point-of-sale data from 120+ retail locations.
+
+EDUCATION
+Bachelor of Science in Applied Statistics & Economics
+University of Illinois Urbana-Champaign | 2016 - 2020

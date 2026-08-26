@@ -1,0 +1,22 @@
+﻿JOB TITLE: Senior AI / LLM & RAG Systems Engineer
+COMPANY: Nexus AI Labs
+LOCATION: San Francisco, CA (Hybrid / Remote)
+EXPERIENCE REQUIRED: 4+ Years
+
+ABOUT THE ROLE:
+Nexus AI Labs is seeking a Senior AI & Machine Learning Engineer to lead the architecture, development, and scaling of our next-generation enterprise Generative AI and RAG platform. You will be responsible for building intelligent agentic workflows, productionizing vector search pipelines, fine-tuning large language models, and maintaining low-latency inference services.
+
+KEY RESPONSIBILITIES:
+• Design, implement, and optimize Retrieval-Augmented Generation (RAG) architectures using LangChain, vector databases (ChromaDB, Pinecone, or FAISS), and state-of-the-art embedding models.
+• Fine-tune and evaluate LLMs (OpenAI, Gemini, Llama, Claude) for complex reasoning, tool usage, and domain-specific knowledge extraction.
+• Build scalable backend microservices and APIs with Python, FastAPI, and Docker.
+• Deploy and maintain AI microservices in cloud environments (AWS/GCP) using Kubernetes, ensuring 99.9% uptime and high throughput.
+• Collaborate with product managers, UX designers, and frontend engineers to deploy production-ready AI agents.
+
+REQUIRED QUALIFICATIONS & SKILLS:
+• 4+ years of hands-on experience in Python, PyTorch, and NLP/LLM engineering.
+• Proven track record with RAG architectures, LangChain, embeddings, and vector databases.
+• Strong foundation in Prompt Engineering, LLM evaluation metrics, and fine-tuning.
+• Experience with cloud deployments (AWS or GCP), Docker, Kubernetes, and FastAPI.
+• Solid background in SQL, PostgreSQL, and data pipeline design.
+• Excellent problem-solving, communication, and cross-functional leadership skills.

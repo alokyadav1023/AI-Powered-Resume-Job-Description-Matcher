@@ -1,0 +1,21 @@
+﻿JOB TITLE: Lead Data Analyst & BI Specialist
+COMPANY: FinCorp Global
+LOCATION: Chicago, IL (Remote)
+EXPERIENCE REQUIRED: 3+ Years
+
+ABOUT THE ROLE:
+FinCorp Global is hiring a Lead Data Analyst to transform complex transactional and financial datasets into predictive business insights, executive dashboards, and strategic forecasts.
+
+KEY RESPONSIBILITIES:
+• Write advanced, high-performance SQL queries to extract and aggregate multi-terabyte data across Snowflake and BigQuery.
+• Build automated, interactive BI dashboards in Tableau and PowerBI for executive leadership.
+• Perform statistical modeling, hypothesis testing, and regression analysis using Python (Pandas, NumPy, Scikit-Learn).
+• Design and maintain automated ETL workflows to ensure data integrity and real-time reporting.
+• Communicate findings and strategic recommendations to stakeholders through data storytelling.
+
+REQUIRED SKILLS:
+• Expert knowledge of SQL and relational / columnar data warehouses (Snowflake, BigQuery, PostgreSQL).
+• Hands-on proficiency in Python for data manipulation (Pandas, NumPy).
+• Proven mastery of Tableau, PowerBI, and Excel data visualization.
+• Strong understanding of statistical modeling, A/B testing, and metrics tracking.
+• Excellent stakeholder communication and presentation skills.

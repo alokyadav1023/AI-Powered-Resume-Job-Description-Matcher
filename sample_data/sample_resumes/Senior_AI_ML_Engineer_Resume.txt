@@ -1,0 +1,35 @@
+﻿ALEX MORGAN
+San Francisco, CA | (555) 382-9012 | alex.morgan.ai@email.com
+LinkedIn: linkedin.com/in/alexmorgan-ai | GitHub: github.com/alexmorgan-ai
+
+PROFESSIONAL SUMMARY
+Innovative Senior AI & Machine Learning Engineer with 6+ years of experience designing and deploying scalable Large Language Model (LLM) architectures, Retrieval-Augmented Generation (RAG) pipelines, and deep learning systems. Proven track record of boosting model inference throughput by 45% and driving enterprise AI adoption across Fortune 500 workflows.
+
+TECHNICAL SKILLS
+• AI / ML & GenAI: LLM Fine-Tuning, RAG, LangChain, LlamaIndex, Transformers, PyTorch, HuggingFace, Prompt Engineering, Embeddings, Scikit-Learn, Vector Databases (ChromaDB, Pinecone, FAISS)
+• Programming: Python, SQL, C++, Bash
+• Backend & Cloud: FastAPI, Flask, Docker, Kubernetes, AWS (SageMaker, Lambda, ECS, S3), Redis, Celery, PostgreSQL
+• DevOps & Practices: CI/CD, GitHub Actions, MLflow, Prometheus, TDD, Agile/Scrum
+
+WORK EXPERIENCE
+Lead AI Engineer | Apex Intelligence Systems | 2022 - Present
+• Spearheaded the architecture of enterprise-scale RAG systems using LangChain, ChromaDB, and OpenAI/Gemini embeddings, serving 250k+ daily queries with sub-200ms latency.
+• Fine-tuned open-source LLMs (Llama-3, Mistral) on domain-specific corpora, improving response factual accuracy by 34% and cutting API token costs by ,000 monthly.
+• Designed automated CI/CD evaluation harnesses with MLflow to continuously benchmark LLM hallucination rates and semantic retrieval precision.
+• Mentored a high-performing team of 6 machine learning engineers and collaborated with product teams on AI agent roadmaps.
+
+Senior Machine Learning Engineer | DataCore Solutions | 2019 - 2022
+• Developed and deployed end-to-end NLP pipelines for automated document classification and entity extraction, processing 2M+ records daily.
+• Optimized deep learning inference pipelines with PyTorch and TensorRT, achieving 3x throughput improvement on AWS GPU clusters.
+• Architected scalable microservices using FastAPI and Docker, orchestrating distributed workloads across Kubernetes clusters.
+
+EDUCATION
+Master of Science in Computer Science (Artificial Intelligence Specialization)
+Stanford University | 2017 - 2019
+
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2013 - 2017
+
+KEY PROJECTS
+• Autonomous AI Agent Orchestrator: Built a multi-agent framework utilizing LangChain and LangGraph for automated multi-step research and codebase refactoring.
+• Semantic Document Search Engine: Developed a vector search engine over 500k technical PDFs utilizing FAISS and sentence-transformers with hybrid keyword search.
