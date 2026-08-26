@@ -13,9 +13,14 @@ load_dotenv()
 from core.parser import parse_resume, extract_text, extract_candidate_name, segment_resume_sections
 from core.nlp_engine import extract_skills, compare_skills, SKILL_TAXONOMY
 from core.embeddings import get_embedding_engine
-from core.scoring import calculate_compatibility_score, calculate_ats_quality_score
-from core.agents import MultiAgentEvaluator, DEFAULT_NVIDIA_KEY, DEFAULT_NVIDIA_BASE_URL, DEFAULT_NVIDIA_MODEL
-from core.rag_engine import RAGEngine
+from core.agents import (
+    MultiAgentEvaluator,
+    DEFAULT_NVIDIA_KEY,
+    DEFAULT_NVIDIA_BASE_URL,
+    DEFAULT_NVIDIA_MODEL,
+    FAST_NVIDIA_MODEL,
+    REASONING_NVIDIA_MODEL,
+)
 from core.optimizer import ResumeOptimizer
 from core.database import DatabaseManager
 
@@ -90,10 +95,10 @@ with st.sidebar:
             help="NVIDIA NIM API Key pre-configured and ready."
         )
         if "Ultra-Fast" in ai_provider:
-            custom_model = "nvidia/nemotron-3-nano-30b-a3b"
+            custom_model = FAST_NVIDIA_MODEL
             st.success("⚡ Ultra-Fast Mode: ~0.35s Latency")
         else:
-            custom_model = "nvidia/nemotron-3-super-120b-a12b"
+            custom_model = REASONING_NVIDIA_MODEL
             st.success("🧠 Deep Reasoning Mode: 120B Nemotron")
     elif ai_provider == "Google Gemini":
         api_key = st.text_input("Gemini API Key", type="password", help="Enter Google AI Studio API Key")

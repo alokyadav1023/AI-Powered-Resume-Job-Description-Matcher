@@ -26,6 +26,8 @@ DEFAULT_NVIDIA_KEY = os.environ.get("NVIDIA_API_KEY", "nvapi-XU_32_K8uKYHADLy2gz
 DEFAULT_NVIDIA_BASE_URL = os.environ.get("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1")
 FAST_NVIDIA_MODEL = "nvidia/nemotron-3-nano-30b-a3b"       # Ultra-fast (~0.35s)
 REASONING_NVIDIA_MODEL = "nvidia/nemotron-3-super-120b-a12b" # Deep reasoning 120B
+DEFAULT_NVIDIA_MODEL = FAST_NVIDIA_MODEL
+
 
 
 class MultiAgentEvaluator:
