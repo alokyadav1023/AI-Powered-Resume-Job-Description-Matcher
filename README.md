@@ -1,13 +1,20 @@
 # 🎯 AI-Powered Resume & Job Description Matcher
 
-An enterprise-grade, intelligent candidate screening and talent intelligence platform powered by **Python, NLP, Semantic Vector Embeddings, Multi-Agent LLMs, RAG Knowledge Search, SQL, and Streamlit**.
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-Nemotron--3-76B900?logo=nvidia&logoColor=white)](https://build.nvidia.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.42+-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![RAG Engine](https://img.shields.io/badge/RAG-Vector%20Search-blueviolet)](https://github.com/alokyadav1023/AI-Powered-Resume-Job-Description-Matcher)
+[![Tests](https://img.shields.io/badge/Tests-10%2F10%20Passing-success?logo=pytest&logoColor=white)](https://github.com/alokyadav1023/AI-Powered-Resume-Job-Description-Matcher)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+An enterprise-grade, intelligent candidate screening and talent intelligence platform powered by **Python, NLP, Semantic Vector Embeddings, NVIDIA NIM Nemotron-3, Multi-Agent LLMs, RAG Knowledge Search, SQL, and Streamlit**.
 
 ---
 
 ## 🌟 Executive Project Overview
 
 - **Role**: AI / Full-Stack Engineer (Self Guided, Team Size: 1)
-- **Tech Stack**: Python 3.11, NVIDIA NIM API (`nvidia/nemotron-3-super-120b-a12b`), NLP, Sentence-Transformers, Vector Embeddings, LangChain / Multi-Agent LLMs, RAG (Retrieval-Augmented Generation), Streamlit, SQLite, SQLAlchemy, Plotly, PyPDF, Python-Docx.
+- **GitHub Repository**: [https://github.com/alokyadav1023/AI-Powered-Resume-Job-Description-Matcher](https://github.com/alokyadav1023/AI-Powered-Resume-Job-Description-Matcher)
 - **Live Public URL**: [https://warrior-tension-leo-baking.trycloudflare.com](https://warrior-tension-leo-baking.trycloudflare.com)
 - **Local URL**: [http://localhost:8501](http://localhost:8501)
 - **Core Functionality**:
