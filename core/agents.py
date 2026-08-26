@@ -1,4 +1,4 @@
-﻿import os
+import os
 import json
 import re
 import unicodedata
@@ -12,6 +12,9 @@ try:
     from openai import OpenAI
 except ImportError:
     OpenAI = None
+
+import warnings
+warnings.filterwarnings("ignore", category=FutureWarning)
 
 try:
     import google.generativeai as genai
