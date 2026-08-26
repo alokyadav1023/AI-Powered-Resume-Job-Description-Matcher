@@ -8,7 +8,7 @@ An enterprise-grade, intelligent candidate screening and talent intelligence pla
 
 - **Role**: AI / Full-Stack Engineer (Self Guided, Team Size: 1)
 - **Tech Stack**: Python 3.11, NVIDIA NIM API (`nvidia/nemotron-3-super-120b-a12b`), NLP, Sentence-Transformers, Vector Embeddings, LangChain / Multi-Agent LLMs, RAG (Retrieval-Augmented Generation), Streamlit, SQLite, SQLAlchemy, Plotly, PyPDF, Python-Docx.
-- **Live Public URL**: [https://dui-talented-devoted-arizona.trycloudflare.com](https://dui-talented-devoted-arizona.trycloudflare.com)
+- **Live Public URL**: [https://watts-sentence-logo-epa.trycloudflare.com](https://watts-sentence-logo-epa.trycloudflare.com)
 - **Local URL**: [http://localhost:8501](http://localhost:8501)
 - **Core Functionality**:
   - Automatically parses PDF, DOCX, and TXT resumes and extracts structured sections, contact metadata, and technical skills.
