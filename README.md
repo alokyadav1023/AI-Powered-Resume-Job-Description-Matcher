@@ -15,7 +15,7 @@ An enterprise-grade, intelligent candidate screening and talent intelligence pla
 
 - **Role**: AI / Full-Stack Engineer (Self Guided, Team Size: 1)
 - **GitHub Repository**: [https://github.com/alokyadav1023/AI-Powered-Resume-Job-Description-Matcher](https://github.com/alokyadav1023/AI-Powered-Resume-Job-Description-Matcher)
-- **Live Public URL**: [https://warrior-tension-leo-baking.trycloudflare.com](https://warrior-tension-leo-baking.trycloudflare.com)
+- **Live Public URL**: [https://versions-creation-achieve-rounds.trycloudflare.com](https://versions-creation-achieve-rounds.trycloudflare.com)
 - **Local URL**: [http://localhost:8501](http://localhost:8501)
 - **Core Functionality**:
   - Automatically parses PDF, DOCX, and TXT resumes and extracts structured sections, contact metadata, and technical skills.
